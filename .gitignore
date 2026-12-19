@@ -1,0 +1,8 @@
+# Original 4K lossless PNG archive (470.35 MiB / 493 MB — exceeds GitHub's 100 MB file limit).
+# Use scroll-cinematic-frames-optimized.zip (17.16 MiB) and frames/ instead.
+scroll-cinematic-frames-4k-24fps.zip
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

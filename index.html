@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitesh Sharma — Web Developer &amp; UI/UX Designer</title>
+  <meta name="description" content="Websites that turn visitors into clients. Scroll-driven portfolio showcase by Nitesh Sharma.">
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="frames/frame_0000.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-mark" aria-label="Nitesh Sharma home">NITESH SHARMA</a>
+
+      <nav class="nav-pill" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cta-pill cta-pill--sm" data-open-contact>
+          <span>Start a Project</span>
+          <span class="cta-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M9 7h8v8"/>
+            </svg>
+          </span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#services" class="mobile-nav-link">Services</a>
+      <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <button type="button" class="cta-pill mobile-nav-cta" data-open-contact>
+        <span>Start a Project</span>
+        <span class="cta-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M9 7h8v8"/>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with Live Scroll-Driven Portrait Canvas Background -->
+    <section class="hero-scroll-stage" id="hero" aria-label="Introduction">
+      <div class="hero-sticky" id="canvas-viewport">
+        <canvas id="sequence-canvas" role="img" aria-label="Scroll-driven cinematic portrait background"></canvas>
+
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <div class="hero-fade-overlay" id="hero-fade-overlay" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <div class="hero-title-group" id="hero-title-group">
+            <p class="hero-eyebrow" id="hero-eyebrow">Hi, I am</p>
+            <h1 class="hero-name" aria-label="Nitesh Sharma">
+              <span class="hero-name-part hero-name-left" id="hero-name-left">Nitesh</span>
+              <span class="hero-name-gap" aria-hidden="true"></span>
+              <span class="hero-name-part hero-name-right" id="hero-name-right">Sharma</span>
+            </h1>
+          </div>
+
+          <div class="hero-bottom" id="hero-bottom">
+            <div class="hero-pitch">
+              <p class="eyebrow-dot">Trusted by 250+ clients</p>
+              <p class="hero-tagline">Websites that turn<br>visitors into clients</p>
+              <div class="cta-row">
+                <button type="button" class="cta-pill" data-open-contact>
+                  <span>Start a Project</span>
+                  <span class="cta-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7M9 7h8v8"/>
+                    </svg>
+                  </span>
+                </button>
+                <a href="#projects" class="cta-ghost">
+                  <span>View My Work</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7l10 10M17 9v8H9"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <aside class="hero-trust-card" aria-label="Client satisfaction rating">
+              <div class="avatar-stack" aria-hidden="true">
+                <span class="avatar avatar-1">AK</span>
+                <span class="avatar avatar-2">SL</span>
+                <span class="avatar avatar-3">MR</span>
+                <span class="avatar avatar-4">JD</span>
+                <span class="avatar avatar-5">NP</span>
+              </div>
+              <p class="trust-headline">99.8% Of My Clients Are Satisfied</p>
+              <p class="trust-rating">
+                <span class="trust-star" aria-hidden="true">★</span>
+                <span>5.0 Out Of 5 (120+ Reviews)</span>
+              </p>
+              <div class="trust-badges">
+                <span class="trust-badge">Fast Turnaround</span>
+                <span class="trust-badge">100% Responsive</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Stats Marquee Ribbon -->
+    <div class="marquee-band" aria-label="Key career highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">6 YEARS EXPERIENCE</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span class="marquee-item">299+ DELIVERIES</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+          <span class="marquee-item">99% POSITIVE REVIEWS</span>
+          <span class="marquee-star" aria-hidden="true">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">6 YEARS EXPERIENCE</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">299+ DELIVERIES</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">99% POSITIVE REVIEWS</span>
+          <span class="marquee-star">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">6 YEARS EXPERIENCE</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">299+ DELIVERIES</span>
+          <span class="marquee-star">✦</span>
+          <span class="marquee-item">99% POSITIVE REVIEWS</span>
+          <span class="marquee-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-label reveal">
+          <p class="eyebrow-dot">About Me</p>
+        </div>
+
+        <div class="about-body reveal">
+          <h2 class="about-statement">
+            Hey there, I&apos;m Nitesh Sharma — a web developer and UI/UX designer. I bridge the gap between aesthetic brilliance and technical precision. I don&apos;t just build sites that look expensive; I build systems designed to scale your business and dominate your niche.
+          </h2>
+          <div class="cta-row">
+            <button type="button" class="cta-pill" data-open-contact>
+              <span>Start a Project</span>
+              <span class="cta-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8"/>
+                </svg>
+              </span>
+            </button>
+            <a href="#projects" class="cta-ghost">
+              <span>View My Work</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 7l10 10M17 9v8H9"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Logo Strip -->
+    <section class="logo-strip" aria-label="Featured clients and brands">
+      <div class="container logo-row reveal">
+        <div class="client-logo logo-vague">Vague</div>
+        <div class="client-logo logo-techhouse">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
+            <path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>
+          </svg>
+          <span><strong>TECH</strong><small>HOUSING</small></span>
+        </div>
+        <div class="client-logo logo-rogue">rogue</div>
+        <div class="client-logo logo-perfect"><span>The</span>Perfect</div>
+        <div class="client-logo logo-zopet">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <circle cx="8" cy="8" r="2.1"/>
+            <circle cx="15.5" cy="7.5" r="2.1"/>
+            <circle cx="6.5" cy="13.5" r="1.9"/>
+            <circle cx="17.5" cy="13" r="1.9"/>
+            <path d="M12 11c-2.8 0-4.8 2.4-4.8 4.6 0 1.6 1.2 2.4 2.6 2.4 1 0 1.6-.4 2.2-.4s1.2.4 2.2.4c1.4 0 2.6-.8 2.6-2.4 0-2.2-2-4.6-4.8-4.6z"/>
+          </svg>
+          <span>ZO.PET</span>
+        </div>
+        <div class="client-logo logo-trava">Trava</div>
+      </div>
+    </section>
+
+    <!-- Selected Work / Staggered Reference Projects Showcase -->
+    <section class="section projects-section" id="projects">
+      <div class="container projects-layout">
+        <div class="projects-col projects-col-left">
+          <article class="project-card reveal" data-project="apexlegal">
+            <button type="button" class="project-trigger" aria-label="View reference project: Apex Legal Consultation Landing Page">
+              <div class="project-media mockup-alexander">
+                <span class="mockup-watermark mockup-watermark--gold" aria-hidden="true">Apex</span>
+                <div class="device-monitor">
+                  <div class="monitor-screen monitor-screen--lawyer">
+                    <div class="mini-nav">
+                      <span>APEX LEGAL</span>
+                      <span class="mini-nav-btn">Book Call</span>
+                    </div>
+                    <div class="lawyer-hero">
+                      <div class="lawyer-copy">
+                        <small>TRUSTED COUNSEL</small>
+                        <strong>Your Trusted<br>Legal Guidance</strong>
+                        <span class="mini-pill mini-pill--gold">Free Consultation</span>
+                      </div>
+                      <div class="lawyer-portrait" aria-hidden="true">
+                        <span class="lawyer-head"></span>
+                        <span class="lawyer-shoulders"></span>
+                      </div>
+                    </div>
+                    <div class="lawyer-wordmark">Apex Legal</div>
+                  </div>
+                  <div class="monitor-stand" aria-hidden="true"></div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Apex Legal — Consultation Landing Page</h3>
+                <p class="project-desc">Designed To Turn High-Intent Visitors Into Booked Legal Consultations.</p>
+                <span class="project-tag">Web Design</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project="novaflow">
+            <button type="button" class="project-trigger" aria-label="View reference project: NovaFlow SaaS Growth Platform">
+              <div class="project-media mockup-novaflow">
+                <div class="device-laptop">
+                  <div class="laptop-screen">
+                    <div class="mini-nav mini-nav--light">
+                      <span class="mini-dot-lime"></span>
+                      <span>NovaFlow</span>
+                      <span class="mini-nav-btn mini-nav-btn--dark">Launch</span>
+                    </div>
+                    <div class="saas-hero">
+                      <small>ANALYTICS SUITE</small>
+                      <strong>Scale Your Pipeline<br>Without Guesswork</strong>
+                      <div class="saas-bars" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="laptop-base" aria-hidden="true"></div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">NovaFlow — SaaS Growth Platform</h3>
+                <p class="project-desc">Conversion-Focused Product Site With Clean Interactive Metrics.</p>
+                <span class="project-tag">UI/UX &amp; Dev</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project="fintrack">
+            <button type="button" class="project-trigger" aria-label="View reference project: FinTrack Personal Finance Web App">
+              <div class="project-media mockup-fintrack">
+                <span class="mockup-watermark mockup-watermark--emerald" aria-hidden="true">FinTrack</span>
+                <div class="fintrack-device">
+                  <div class="fintrack-top">
+                    <span class="fintrack-brand">FINTRACK</span>
+                    <span class="fintrack-pill">+18.4% YTD</span>
+                  </div>
+                  <div class="fintrack-balance">
+                    <small>TOTAL PORTFOLIO</small>
+                    <strong>₹8,42,500</strong>
+                  </div>
+                  <svg class="fintrack-chart" viewBox="0 0 220 58" fill="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="finGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#34d399" stop-opacity="0.45"/>
+                        <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M4 46 C 34 42, 48 28, 76 32 C 102 36, 118 18, 146 22 C 174 26, 192 8, 216 6 L216 56 L4 56 Z" fill="url(#finGrad)"/>
+                    <path d="M4 46 C 34 42, 48 28, 76 32 C 102 36, 118 18, 146 22 C 174 26, 192 8, 216 6" stroke="#34d399" stroke-width="2.6" stroke-linecap="round"/>
+                  </svg>
+                  <div class="fintrack-row">
+                    <span>Savings Goal</span>
+                    <strong>78%</strong>
+                  </div>
+                  <div class="fintrack-progress" aria-hidden="true"><span></span></div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">FinTrack — Personal Finance Web App</h3>
+                <p class="project-desc">Minimal Dashboard UI For Tracking Cashflow, Budgets &amp; Savings Goals.</p>
+                <span class="project-tag">Full-Stack UI</span>
+              </div>
+            </button>
+          </article>
+        </div>
+
+        <div class="projects-col projects-col-right">
+          <div class="projects-heading reveal">
+            <p class="eyebrow-dot">Reference Projects</p>
+            <h2 class="section-title">Selected Work That Delivers Results</h2>
+          </div>
+
+          <article class="project-card reveal" data-project="pulsemed">
+            <button type="button" class="project-trigger" aria-label="View reference project: PulseMed Mobile Scheduling Website">
+              <div class="project-media mockup-trava">
+                <span class="mockup-watermark mockup-watermark--blue" aria-hidden="true">Pulse</span>
+                <div class="device-phone">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="phone-screen">
+                    <span class="phone-chip">PULSEMED</span>
+                    <strong>Smart Scheduling<br>Starts Here</strong>
+                    <p>Instant booking, refill alerts &amp; pharmacy delivery in one seamless flow.</p>
+                    <span class="phone-btn">Get Started →</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">PulseMed — Mobile Scheduling Website</h3>
+                <p class="project-desc">Built To Guide Healthcare Users Smoothly From Discovery To Booking.</p>
+                <span class="project-tag">Web Development</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project="aurelia">
+            <button type="button" class="project-trigger" aria-label="View reference project: Aurelia Luxury Watch Showcase">
+              <div class="project-media mockup-aurelia">
+                <span class="mockup-watermark mockup-watermark--amber" aria-hidden="true">Aurelia</span>
+                <div class="aurelia-showcase">
+                  <svg class="watch-dial" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                    <circle cx="60" cy="60" r="50" stroke="#e5a255" stroke-opacity="0.35" stroke-width="2"/>
+                    <circle cx="60" cy="60" r="42" fill="#130d09" stroke="#f0a854" stroke-width="3.2"/>
+                    <circle cx="60" cy="60" r="35" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 8.2"/>
+                    <line x1="60" y1="60" x2="60" y2="33" stroke="#f8f3ef" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="60" y1="60" x2="80" y2="52" stroke="#f06422" stroke-width="2.4" stroke-linecap="round"/>
+                    <circle cx="60" cy="60" r="4" fill="#f0a854"/>
+                  </svg>
+                  <div class="aurelia-meta">
+                    <small>CHRONOGRAPH 04</small>
+                    <strong>Crafted In Motion</strong>
+                    <span class="aurelia-cta">Explore Edition ↗</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">Aurelia — Luxury Watch Showcase</h3>
+                <p class="project-desc">Scroll-Driven Cinematic Product Launch With Frame-Synced Storytelling.</p>
+                <span class="project-tag">Interactive Motion</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="project-card reveal" data-project="brewcraft">
+            <button type="button" class="project-trigger" aria-label="View reference project: BrewCraft D2C Coffee Roastery">
+              <div class="project-media mockup-brewcraft">
+                <span class="mockup-watermark mockup-watermark--roast" aria-hidden="true">Roast</span>
+                <div class="brew-card">
+                  <div class="brew-head">
+                    <span>BREWCRAFT</span>
+                    <span class="brew-bag-tag">SINGLE ORIGIN</span>
+                  </div>
+                  <div class="brew-body">
+                    <div class="brew-pouch" aria-hidden="true">
+                      <span class="brew-label">HOUSE<br>BLEND<br><small>250G</small></span>
+                    </div>
+                    <div class="brew-copy">
+                      <strong>Small-Batch<br>Morning Ritual</strong>
+                      <div class="brew-pills">
+                        <span>Dark</span>
+                        <span>Caramel</span>
+                      </div>
+                      <span class="brew-buy">Shop Now — ₹499</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3 class="project-title">BrewCraft — D2C Coffee Roastery Store</h3>
+                <p class="project-desc">Editorial Storefront Built For Fast Checkout &amp; Repeat Subscriptions.</p>
+                <span class="project-tag">E-Commerce</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow-dot">What I Do</p>
+            <h2 class="section-title">Services Built For Growth</h2>
+          </div>
+          <p class="section-subtitle">
+            Every build combines strategic clarity, sharp visual direction, and engineering tuned for 60fps performance.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-num">01</span>
+            <h3 class="service-title">Web Design &amp; UI/UX</h3>
+            <p class="service-desc">High-converting visual systems, interactive prototypes, and editorial layouts tailored to your audience and brand positioning.</p>
+            <ul class="service-list">
+              <li>Design systems &amp; typography</li>
+              <li>Conversion wireframing</li>
+              <li>Responsive desktop &amp; mobile UI</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-num">02</span>
+            <h3 class="service-title">Scroll &amp; Web Development</h3>
+            <p class="service-desc">Production-ready frontends with silky scroll-driven storytelling, clean semantics, instant loads, and crisp motion across devices.</p>
+            <ul class="service-list">
+              <li>Custom canvas &amp; scroll animations</li>
+              <li>Performance &amp; Core Web Vitals</li>
+              <li>Accessible semantic markup</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-num">03</span>
+            <h3 class="service-title">Landing Pages &amp; Launch</h3>
+            <p class="service-desc">Focused campaign and product sites engineered to capture leads, build immediate trust, and turn cold traffic into booked calls.</p>
+            <ul class="service-list">
+              <li>Offer hierarchy &amp; copy flow</li>
+              <li>CRM &amp; booking integrations</li>
+              <li>Analytics &amp; iterative polish</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <p class="eyebrow-dot">Client Feedback</p>
+            <h2 class="section-title">Trusted By Founders &amp; Brands</h2>
+          </div>
+          <p class="section-subtitle">
+            5.0 average rating across 120+ verified client reviews with repeat partnerships and measurable conversion lifts.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">&ldquo;Our consultation bookings nearly doubled in the first month after launching the new landing page. The visual craft and speed blew past every agency we spoke with.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar avatar-1" aria-hidden="true">AR</span>
+              <div>
+                <strong>Alexander Reed</strong>
+                <span>Managing Partner, Apex Legal</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">&ldquo;Rare mix of strong design taste and real engineering discipline. Our product site glides effortlessly on mobile and desktop without sacrificing a millisecond of speed.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar avatar-2" aria-hidden="true">MP</span>
+              <div>
+                <strong>Maya Patel</strong>
+                <span>Head of Growth, PulseMed</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testimonial-quote">&ldquo;Delivered ahead of schedule, nailed our brand voice on the first pass, and built a design system our internal team still relies on every single launch.&rdquo;</p>
+            <footer class="testimonial-author">
+              <span class="avatar avatar-4" aria-hidden="true">DK</span>
+              <div>
+                <strong>David Kim</strong>
+                <span>Co-Founder, NovaFlow</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="eyebrow-dot">Let&apos;s Work Together</p>
+            <h2 class="contact-title">Ready to turn visitors<br>into your next clients?</h2>
+            <p class="contact-desc">Share your project goals, timeline, and budget. I respond within 24 hours with a tailored scope and launch plan.</p>
+            <div class="cta-row">
+              <button type="button" class="cta-pill" data-open-contact>
+                <span>Start a Project</span>
+                <span class="cta-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M9 7h8v8"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+            <div class="direct-contact-row" aria-label="Direct contact details">
+              <a href="mailto:nitesh868980@gmail.com" class="direct-contact-link">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span>nitesh868980@gmail.com</span>
+              </a>
+              <a href="tel:9372036411" class="direct-contact-link">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>9372036411</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-stats" aria-label="Availability highlights">
+            <div class="contact-stat">
+              <strong>24h</strong>
+              <span>Average response</span>
+            </div>
+            <div class="contact-stat">
+              <strong>299+</strong>
+              <span>Shipped projects</span>
+            </div>
+            <div class="contact-stat">
+              <strong>99.8%</strong>
+              <span>Client satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#hero" class="brand-mark footer-brand">NITESH SHARMA</a>
+          <p class="footer-bio">
+            Web developer &amp; UI/UX designer crafting high-converting websites and scroll-driven digital experiences built to perform.
+          </p>
+          <span class="footer-availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for select projects</span>
+          </span>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-list">
+            <li><a href="#services">Web Design &amp; UI/UX</a></li>
+            <li><a href="#services">Scroll &amp; Web Development</a></li>
+            <li><a href="#services">Landing Pages &amp; Launch</a></li>
+            <li><a href="#projects">Case Studies</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-connect">
+          <h3 class="footer-heading">Get in Touch</h3>
+          <a href="mailto:nitesh868980@gmail.com" class="footer-email">nitesh868980@gmail.com</a>
+          <a href="tel:9372036411" class="footer-phone">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>9372036411</span>
+          </a>
+          <button type="button" class="cta-pill cta-pill--sm footer-cta" data-open-contact>
+            <span>Start a Project</span>
+            <span class="cta-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M9 7h8v8"/>
+              </svg>
+            </span>
+          </button>
+          <div class="footer-socials" aria-label="Social links">
+            <a href="#contact" class="social-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.08 8.22C14.28 8.22 13.36 9.21 12.88 9.96V8.5H9.52C9.56 9.48 9.52 19.5 9.52 19.5H12.88V13.36C12.88 13.02 12.91 12.69 13.01 12.45C13.28 11.78 13.9 11.09 14.94 11.09C16.31 11.09 17.07 12.13 17.07 13.66V19.5H20.44V13.02Z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.58 2 12.23C2 16.75 4.87 20.58 8.84 21.93C9.34 22.02 9.52 21.71 9.52 21.44C9.52 21.2 9.51 20.39 9.51 19.54C7 20.09 6.35 18.46 6.15 17.89C6.04 17.6 5.55 16.71 5.12 16.47C4.77 16.28 4.27 15.81 5.11 15.8C5.9 15.79 6.46 16.54 6.65 16.85C7.55 18.4 8.99 17.96 9.56 17.69C9.65 17.03 9.91 16.58 10.2 16.32C7.98 16.06 5.65 15.18 5.65 11.27C5.65 10.16 6.04 9.24 6.68 8.53C6.58 8.27 6.23 7.22 6.78 5.81C6.78 5.81 7.62 5.54 9.53 6.86C10.33 6.63 11.17 6.52 12.02 6.52C12.87 6.52 13.71 6.63 14.51 6.86C16.42 5.53 17.26 5.81 17.26 5.81C17.81 7.22 17.46 8.27 17.36 8.53C18 9.24 18.39 10.15 18.39 11.27C18.39 15.19 16.05 16.06 13.82 16.32C14.18 16.64 14.5 17.25 14.5 18.21C14.5 19.58 14.49 21.09 14.49 21.44C14.49 21.71 14.67 22.03 15.17 21.93C19.13 20.58 22 16.74 22 12.23C22 6.58 17.52 2 12 2Z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="X">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M18.24 3H21.31L14.61 10.66L22.5 21H16.32L11.48 14.71L5.95 21H2.88L10.05 12.81L2.5 3H8.83L13.2 8.75L18.24 3ZM17.16 19.16H18.86L7.91 4.74H6.09L17.16 19.16Z"/>
+              </svg>
+            </a>
+            <a href="#contact" class="social-btn" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"/>
+                <path d="M8.56 2.9c4.37 5.9 6.03 10.5 7.41 17.9"/>
+                <path d="M21.4 10.8c-6.8-.9-13.2.8-18.1 5.6"/>
+                <path d="M4.5 7.2c5.2.3 10.7-.6 15-4.1"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">Nitesh Sharma</div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Nitesh Sharma. All rights reserved.</p>
+        <p class="footer-note">Designed &amp; built for smooth scroll storytelling.</p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <p class="eyebrow-dot" id="project-modal-tag">Web Design</p>
+      <h3 class="modal-title" id="project-modal-title">Project Title</h3>
+      <p class="modal-desc" id="project-modal-desc">Project summary.</p>
+      <div class="modal-meta">
+        <div>
+          <span>Outcome</span>
+          <strong id="project-modal-outcome">—</strong>
+        </div>
+        <div>
+          <span>Timeline</span>
+          <strong id="project-modal-timeline">—</strong>
+        </div>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="cta-pill" data-open-contact data-close-first="project-modal">
+          <span>Build Something Similar</span>
+          <span class="cta-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M9 7h8v8"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Start a Project Inquiry Modal -->
+  <div class="modal-backdrop" id="contact-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <p class="eyebrow-dot">Start a Project</p>
+      <h3 class="modal-title" id="contact-modal-title">Tell me about your website</h3>
+
+      <form class="inquiry-form" id="inquiry-form" novalidate>
+        <div class="field-group">
+          <label for="inq-name">Your Name</label>
+          <input type="text" id="inq-name" name="name" placeholder="Jordan Taylor" required>
+        </div>
+        <div class="field-group">
+          <label for="inq-email">Email Address</label>
+          <input type="email" id="inq-email" name="email" placeholder="you@company.com" required>
+        </div>
+        <div class="field-group">
+          <label for="inq-service">Project Type</label>
+          <select id="inq-service" name="service">
+            <option value="Web Design & UI/UX">Web Design &amp; UI/UX</option>
+            <option value="Scroll & Web Development">Scroll &amp; Web Development</option>
+            <option value="Landing Page & Launch">Landing Page &amp; Launch</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="inq-details">Project Details</label>
+          <textarea id="inq-details" name="details" rows="3" placeholder="Share goals, target launch date, or inspiration links..." required></textarea>
+        </div>
+        <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+        <button type="submit" class="cta-pill form-submit">
+          <span>Send Inquiry</span>
+          <span class="cta-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17L17 7M9 7h8v8"/>
+            </svg>
+          </span>
+        </button>
+      </form>
+
+      <div class="form-success" id="form-success" hidden>
+        <p class="success-badge">Inquiry Saved Locally</p>
+        <p class="modal-desc">Thanks for reaching out! You can also reach Nitesh directly at <a href="mailto:nitesh868980@gmail.com" class="inline-contact-link">nitesh868980@gmail.com</a> or <a href="tel:9372036411" class="inline-contact-link">9372036411</a>.</p>
+        <button type="button" class="cta-pill" data-close-modal>
+          <span>Back to Portfolio</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=5" defer></script>
+</body>
+</html>
