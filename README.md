@@ -21,4 +21,4 @@ Then visit `http://localhost:4173/`.
 
 ## Notes
 
-The original `470.35 MiB` (`493 MB`) lossless 4K PNG archive (`scroll-cinematic-frames-4k-24fps.zip`) is excluded via `.gitignore` because it exceeds GitHub's `100 MB` per-file limit. An optimized `17.16 MiB` archive (`scroll-cinematic-frames-optimized.zip`, **96.4% smaller**) and the extracted web-ready frames in `frames/` are included instead.
+`scroll-cinematic-frames-4k-24fps.zip` (`33.77 MiB`) contains the 100 unique `3840x2160` (4K) frames as optimized JPEG (quality 88) plus `sequence.json` with the full 120-frame timeline map (**92.8% smaller** than the original `470.35 MiB` lossless PNG archive). Web-ready `1920x1080` frames live in `frames/` alongside `scroll-cinematic-frames-optimized.zip` (`17.16 MiB`).
