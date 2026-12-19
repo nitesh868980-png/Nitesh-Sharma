@@ -4,15 +4,16 @@
   /* ========================================================================
      1. Scroll-Driven Portrait Frame Sequence (Critically Damped Spring)
      ======================================================================== */
+  const isCoarsePointer = window.matchMedia('(pointer: coarse)').matches;
   const FRAME_COUNT = 100;
   const FRAME_DIR = 'frames';
-  const CONCURRENCY = 6;
-  const SPRING_OMEGA = 10.5;
+  const CONCURRENCY = isCoarsePointer ? 4 : 6;
+  const SPRING_OMEGA = isCoarsePointer ? 12 : 10.5;
   const SNAP_EPSILON = 0.002;
   const VELOCITY_EPSILON = 0.01;
   const BLEND_MIN_VELOCITY = 0.6;
   const BLEND_FULL_VELOCITY = 3.6;
-  const MAX_DPR = 2;
+  const MAX_DPR = isCoarsePointer ? 1.5 : 2;
 
   const stage = document.getElementById('hero');
   const viewport = document.getElementById('canvas-viewport');
@@ -84,6 +85,17 @@
         const h = Math.max(1, Math.round(rect.height));
         const dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
 
+        // Ignore small mobile browser URL-bar height shifts to avoid mid-scroll canvas flashes.
+        const isMinorMobileBarShift =
+          isCoarsePointer &&
+          viewportWidth > 0 &&
+          w === viewportWidth &&
+          dpr === currentDpr &&
+          Math.abs(h - viewportHeight) < 110;
+        if (isMinorMobileBarShift) {
+          return false;
+        }
+
         if (w === viewportWidth && h === viewportHeight && dpr === currentDpr) {
           return false;
         }
@@ -121,7 +133,9 @@
         const drawW = iw * scale;
         const drawH = ih * scale;
 
-        const anchorX = 0.48 - 0.12 * progress;
+        const isPortrait = viewportHeight > viewportWidth;
+        // Center slightly closer to the face on portrait phones/tablets so eyes stay well-framed.
+        const anchorX = isPortrait ? 0.46 - 0.1 * progress : 0.48 - 0.12 * progress;
         const anchorY = 0.14;
 
         return {
@@ -154,7 +168,8 @@
           return;
         }
 
-        const isMobile = viewportWidth <= 720;
+        const isStackedHero =
+          viewportWidth <= 820 || (viewportWidth <= 1024 && viewportHeight > viewportWidth);
         const titleFade = 1 - smoothstep(0.08, 0.54, progress);
         const titleDrift = smoothstep(0, 0.6, progress);
         const bottomFade = 1 - smoothstep(0.05, 0.42, progress);
@@ -168,11 +183,11 @@
           heroEyebrow.style.transform = `translate3d(0, ${(-titleDrift * 22).toFixed(1)}px, 0)`;
         }
         if (heroNameLeft) {
-          const shiftX = isMobile ? -titleDrift * 18 : -titleDrift * Math.min(130, viewportWidth * 0.085);
+          const shiftX = isStackedHero ? -titleDrift * 16 : -titleDrift * Math.min(130, viewportWidth * 0.085);
           heroNameLeft.style.transform = `translate3d(${shiftX.toFixed(1)}px, ${(-titleDrift * 14).toFixed(1)}px, 0)`;
         }
         if (heroNameRight) {
-          const shiftX = isMobile ? titleDrift * 18 : titleDrift * Math.min(130, viewportWidth * 0.085);
+          const shiftX = isStackedHero ? titleDrift * 16 : titleDrift * Math.min(130, viewportWidth * 0.085);
           heroNameRight.style.transform = `translate3d(${shiftX.toFixed(1)}px, ${(-titleDrift * 14).toFixed(1)}px, 0)`;
         }
         if (heroBottom) {
@@ -463,11 +478,16 @@
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
+  let menuOpenScrollY = 0;
+
   function updateHeaderScrollState() {
     if (!header) return;
     header.classList.toggle('is-scrolled', window.scrollY > 40);
     if (stage && viewport && window.scrollY < stage.offsetHeight - viewport.clientHeight * 0.5) {
       navLinks.forEach((link) => link.classList.remove('is-active'));
+    }
+    if (mobileNav && mobileNav.classList.contains('is-open') && Math.abs(window.scrollY - menuOpenScrollY) > 120) {
+      setMobileMenu(false);
     }
   }
 
@@ -476,6 +496,7 @@
 
   function setMobileMenu(open) {
     if (!menuToggle || !mobileNav) return;
+    if (open) menuOpenScrollY = window.scrollY;
     menuToggle.setAttribute('aria-expanded', String(open));
     mobileNav.setAttribute('aria-hidden', String(!open));
     mobileNav.classList.toggle('is-open', open);
